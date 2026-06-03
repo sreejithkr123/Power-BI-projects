@@ -1,0 +1,501 @@
+CustomerID,Gender,SeniorCitizen,Partner,Dependents,Tenure,PhoneService,InternetService,MonthlyCharges,TotalCharges,Churn
+1,Male,0,Yes,Yes,46,Yes,No,52.01,2392.46,Yes
+2,Female,0,No,No,15,Yes,Fiber optic,92.77,1391.55,No
+3,Male,1,No,No,25,Yes,Fiber optic,71.91,1797.75,No
+4,Male,0,Yes,No,71,Yes,Fiber optic,98.93,7024.03,No
+5,Male,0,Yes,No,17,No,Fiber optic,119.04,2023.68,No
+6,Female,0,Yes,Yes,9,Yes,DSL,38.47,346.23,Yes
+7,Male,1,No,No,38,No,Fiber optic,119.45,4539.1,No
+8,Male,0,No,Yes,48,Yes,No,27.16,1303.68,No
+9,Male,0,No,Yes,60,Yes,No,18.24,1094.4,No
+10,Female,0,No,Yes,63,Yes,Fiber optic,22.5,1417.5,No
+11,Male,0,Yes,Yes,2,Yes,No,52.86,105.72,No
+12,Male,1,Yes,Yes,11,Yes,Fiber optic,82.56,908.16,No
+13,Male,0,Yes,No,64,Yes,No,25.04,1602.56,No
+14,Male,0,Yes,No,21,Yes,DSL,18.58,390.18,Yes
+15,Female,1,No,No,18,Yes,DSL,113.58,2044.44,No
+16,Male,0,No,No,64,Yes,Fiber optic,101.84,6517.76,No
+17,Female,0,Yes,Yes,38,Yes,Fiber optic,100.54,3820.52,Yes
+18,Female,0,Yes,No,32,Yes,Fiber optic,108.21,3462.72,No
+19,Female,0,No,Yes,11,Yes,No,89.4,983.4,No
+20,Male,0,Yes,No,45,Yes,Fiber optic,28.65,1289.25,No
+21,Female,0,No,Yes,33,Yes,DSL,58.71,1937.43,Yes
+22,Male,0,Yes,Yes,41,No,No,91.76,3762.16,No
+23,Female,1,Yes,No,8,Yes,Fiber optic,46.59,372.72,Yes
+24,Female,1,Yes,Yes,11,Yes,No,88.12,969.32,No
+25,Female,0,Yes,Yes,51,No,No,20.5,1045.5,Yes
+26,Female,0,Yes,No,41,Yes,Fiber optic,49.23,2018.43,No
+27,Female,0,Yes,Yes,17,Yes,No,74.01,1258.17,No
+28,Female,0,Yes,No,46,Yes,DSL,82.47,3793.62,No
+29,Female,0,No,No,32,Yes,DSL,76.86,2459.52,No
+30,Female,0,No,No,54,Yes,No,89.17,4815.18,No
+31,Male,1,No,Yes,20,Yes,Fiber optic,18.62,372.4,No
+32,Male,0,No,Yes,33,Yes,No,28.3,933.9,Yes
+33,Female,0,No,Yes,40,Yes,DSL,106.63,4265.2,No
+34,Female,0,Yes,No,32,No,No,87.54,2801.28,Yes
+35,Female,0,Yes,Yes,2,Yes,No,29.52,59.04,No
+36,Male,0,No,No,33,Yes,DSL,103.89,3428.37,Yes
+37,Female,0,Yes,No,30,Yes,No,42.71,1281.3,No
+38,Male,0,No,Yes,33,Yes,No,66.78,2203.74,No
+39,Male,0,No,No,26,Yes,Fiber optic,32.81,853.06,No
+40,Male,0,Yes,Yes,22,Yes,Fiber optic,90.43,1989.46,Yes
+41,Male,0,Yes,Yes,66,Yes,DSL,86.02,5677.32,No
+42,Male,0,Yes,Yes,38,Yes,DSL,39.53,1502.14,No
+43,Female,0,No,Yes,46,Yes,DSL,106.07,4879.22,No
+44,Female,0,Yes,Yes,15,Yes,Fiber optic,58.93,883.95,No
+45,Female,0,No,No,44,Yes,DSL,47.84,2104.96,No
+46,Female,0,No,No,49,Yes,DSL,33.54,1643.46,No
+47,Female,0,No,No,61,Yes,DSL,45.15,2754.15,No
+48,Male,0,Yes,Yes,67,Yes,Fiber optic,20.25,1356.75,No
+49,Female,0,Yes,Yes,6,Yes,No,77.49,464.94,No
+50,Female,0,No,Yes,9,Yes,DSL,103.91,935.19,Yes
+51,Male,0,Yes,No,6,Yes,No,74.0,444.0,Yes
+52,Female,0,Yes,Yes,32,Yes,DSL,40.37,1291.84,Yes
+53,Male,0,Yes,No,41,Yes,No,21.43,878.63,Yes
+54,Female,0,No,No,8,Yes,Fiber optic,39.89,319.12,No
+55,Male,0,No,Yes,50,Yes,Fiber optic,60.44,3022.0,No
+56,Female,1,Yes,Yes,62,Yes,DSL,95.48,5919.76,Yes
+57,Female,0,No,No,62,Yes,No,37.16,2303.92,No
+58,Male,0,Yes,Yes,7,Yes,Fiber optic,91.42,639.94,Yes
+59,Male,0,Yes,No,4,Yes,DSL,106.43,425.72,No
+60,Male,0,Yes,Yes,6,Yes,DSL,64.3,385.8,No
+61,Male,0,Yes,Yes,58,No,Fiber optic,101.79,5903.82,No
+62,Male,0,No,No,22,Yes,Fiber optic,74.58,1640.76,Yes
+63,Male,0,No,Yes,26,No,DSL,82.98,2157.48,No
+64,Male,1,No,No,3,Yes,No,71.68,215.04,No
+65,Male,0,Yes,Yes,41,Yes,No,65.24,2674.84,No
+66,Female,0,Yes,No,60,Yes,No,41.93,2515.8,No
+67,Female,0,Yes,No,14,Yes,DSL,48.93,685.02,No
+68,Male,0,No,Yes,12,Yes,Fiber optic,47.58,570.96,Yes
+69,Female,0,Yes,No,12,Yes,DSL,75.46,905.52,No
+70,Female,0,No,Yes,13,Yes,Fiber optic,30.24,393.12,No
+71,Female,0,No,Yes,25,Yes,No,111.51,2787.75,No
+72,Female,0,No,Yes,45,Yes,No,91.51,4117.95,Yes
+73,Male,0,No,No,19,Yes,Fiber optic,58.95,1120.05,No
+74,Female,0,No,No,55,Yes,Fiber optic,34.18,1879.9,No
+75,Male,1,No,Yes,45,Yes,DSL,107.96,4858.2,No
+76,Female,0,Yes,Yes,8,Yes,No,102.03,816.24,No
+77,Female,0,Yes,No,53,Yes,DSL,91.62,4855.86,No
+78,Female,0,No,Yes,55,Yes,DSL,45.7,2513.5,Yes
+79,Male,0,No,Yes,32,Yes,DSL,59.05,1889.6,No
+80,Female,0,Yes,No,51,No,No,28.48,1452.48,No
+81,Male,0,No,Yes,44,Yes,DSL,37.28,1640.32,No
+82,Female,0,No,No,70,Yes,DSL,97.87,6850.9,No
+83,Male,0,Yes,Yes,18,Yes,DSL,90.93,1636.74,No
+84,Female,0,No,No,22,Yes,DSL,78.54,1727.88,No
+85,Male,0,No,Yes,37,Yes,DSL,109.36,4046.32,Yes
+86,Male,0,No,Yes,56,Yes,DSL,77.49,4339.44,No
+87,Female,1,Yes,No,59,Yes,No,65.63,3872.17,No
+88,Male,0,Yes,Yes,3,No,DSL,52.72,158.16,No
+89,Female,0,Yes,No,28,Yes,Fiber optic,113.93,3190.04,Yes
+90,Female,0,No,Yes,35,Yes,DSL,26.44,925.4,No
+91,Female,0,No,No,61,Yes,DSL,112.95,6889.95,No
+92,Female,0,Yes,No,54,Yes,No,102.32,5525.28,Yes
+93,Female,0,No,No,63,Yes,No,31.25,1968.75,No
+94,Female,0,No,No,7,Yes,Fiber optic,75.63,529.41,Yes
+95,Female,0,No,Yes,49,Yes,Fiber optic,106.39,5213.11,No
+96,Female,0,No,Yes,31,Yes,No,76.32,2365.92,Yes
+97,Female,0,No,No,58,Yes,No,110.53,6410.74,Yes
+98,Female,0,Yes,No,61,Yes,DSL,114.18,6964.98,No
+99,Female,0,No,No,24,Yes,No,61.08,1465.92,No
+100,Male,0,Yes,Yes,20,Yes,Fiber optic,56.49,1129.8,No
+101,Male,0,No,Yes,37,Yes,DSL,113.5,4199.5,Yes
+102,Female,1,Yes,Yes,4,Yes,Fiber optic,86.86,347.44,No
+103,Female,0,No,Yes,20,Yes,DSL,29.83,596.6,No
+104,Female,0,Yes,No,60,Yes,No,22.31,1338.6,No
+105,Female,0,No,No,24,Yes,Fiber optic,75.59,1814.16,No
+106,Female,0,Yes,No,50,Yes,DSL,112.88,5644.0,No
+107,Female,0,No,Yes,49,No,DSL,104.11,5101.39,No
+108,Female,0,Yes,Yes,51,Yes,No,86.94,4433.94,No
+109,Female,1,No,Yes,36,Yes,No,32.19,1158.84,No
+110,Male,0,Yes,No,66,Yes,No,43.93,2899.38,No
+111,Female,0,Yes,No,34,Yes,Fiber optic,107.3,3648.2,No
+112,Male,0,No,Yes,36,Yes,DSL,36.65,1319.4,No
+113,Female,0,No,No,6,Yes,No,46.4,278.4,Yes
+114,Female,0,Yes,Yes,39,Yes,Fiber optic,31.22,1217.58,No
+115,Male,1,No,Yes,42,Yes,Fiber optic,86.96,3652.32,No
+116,Female,0,Yes,No,58,Yes,Fiber optic,114.29,6628.82,No
+117,Male,1,Yes,Yes,12,Yes,No,45.43,545.16,No
+118,Female,1,Yes,No,3,Yes,No,66.49,199.47,Yes
+119,Female,0,No,Yes,18,Yes,DSL,82.7,1488.6,No
+120,Male,0,Yes,No,40,Yes,DSL,119.95,4798.0,No
+121,Female,0,Yes,No,21,Yes,No,28.69,602.49,No
+122,Male,0,No,No,15,No,Fiber optic,68.85,1032.75,No
+123,Female,0,No,Yes,26,Yes,Fiber optic,57.28,1489.28,No
+124,Male,0,No,Yes,8,Yes,Fiber optic,106.31,850.48,Yes
+125,Male,0,No,No,42,Yes,DSL,66.55,2795.1,No
+126,Female,0,Yes,No,44,Yes,Fiber optic,29.32,1290.08,No
+127,Female,0,Yes,Yes,14,Yes,DSL,82.71,1157.94,No
+128,Male,0,Yes,Yes,2,Yes,DSL,96.62,193.24,No
+129,Female,0,Yes,Yes,37,Yes,Fiber optic,18.29,676.73,No
+130,Female,0,No,No,69,Yes,Fiber optic,105.61,7287.09,No
+131,Female,0,Yes,Yes,38,Yes,No,36.97,1404.86,No
+132,Male,0,Yes,Yes,41,Yes,No,74.31,3046.71,Yes
+133,Male,0,No,No,62,Yes,Fiber optic,60.41,3745.42,No
+134,Male,1,Yes,Yes,60,No,DSL,91.4,5484.0,No
+135,Male,0,Yes,Yes,14,Yes,DSL,55.86,782.04,No
+136,Male,0,Yes,Yes,2,Yes,DSL,106.72,213.44,No
+137,Male,0,Yes,No,70,No,DSL,92.51,6475.7,No
+138,Male,0,Yes,No,17,Yes,DSL,84.07,1429.19,Yes
+139,Male,0,Yes,No,28,Yes,No,99.22,2778.16,No
+140,Male,0,No,No,66,Yes,Fiber optic,94.91,6264.06,No
+141,Female,1,No,No,35,Yes,No,21.67,758.45,No
+142,Male,0,Yes,No,5,Yes,DSL,58.26,291.3,Yes
+143,Female,0,Yes,No,65,Yes,DSL,112.94,7341.1,Yes
+144,Female,0,No,Yes,40,Yes,DSL,30.82,1232.8,No
+145,Female,0,Yes,Yes,56,No,DSL,93.18,5218.08,No
+146,Male,1,Yes,No,36,Yes,Fiber optic,117.41,4226.76,Yes
+147,Male,1,Yes,Yes,45,Yes,DSL,23.32,1049.4,No
+148,Male,0,No,Yes,23,Yes,Fiber optic,87.58,2014.34,No
+149,Male,0,Yes,No,47,Yes,DSL,65.75,3090.25,Yes
+150,Female,0,No,Yes,31,Yes,Fiber optic,77.08,2389.48,No
+151,Male,0,Yes,Yes,11,No,No,26.7,293.7,No
+152,Male,1,No,Yes,10,Yes,DSL,22.39,223.9,No
+153,Male,0,No,Yes,67,Yes,Fiber optic,86.02,5763.34,No
+154,Male,0,Yes,Yes,14,Yes,No,101.98,1427.72,No
+155,Male,0,No,No,10,Yes,DSL,97.77,977.7,No
+156,Female,1,Yes,No,1,Yes,DSL,73.47,73.47,No
+157,Male,0,No,No,5,Yes,DSL,28.19,140.95,No
+158,Female,0,Yes,Yes,20,Yes,Fiber optic,88.18,1763.6,Yes
+159,Male,1,Yes,No,8,Yes,Fiber optic,42.67,341.36,No
+160,Female,0,No,Yes,43,Yes,No,110.93,4769.99,No
+161,Male,0,Yes,Yes,1,No,Fiber optic,103.5,103.5,No
+162,Male,1,Yes,Yes,57,Yes,Fiber optic,90.36,5150.52,Yes
+163,Female,1,No,Yes,64,Yes,DSL,114.78,7345.92,No
+164,Female,0,Yes,No,28,Yes,DSL,21.21,593.88,Yes
+165,Female,0,Yes,No,37,Yes,DSL,93.09,3444.33,No
+166,Male,0,No,Yes,47,Yes,DSL,51.68,2428.96,No
+167,Female,0,No,No,37,Yes,DSL,110.42,4085.54,Yes
+168,Male,0,Yes,Yes,49,Yes,DSL,45.2,2214.8,No
+169,Male,0,Yes,No,44,Yes,DSL,91.94,4045.36,No
+170,Female,0,No,No,56,Yes,No,107.52,6021.12,No
+171,Female,0,No,Yes,28,No,No,22.25,623.0,No
+172,Male,0,Yes,No,6,No,No,58.56,351.36,No
+173,Male,0,No,Yes,61,Yes,No,95.76,5841.36,Yes
+174,Female,0,Yes,No,20,Yes,DSL,64.4,1288.0,No
+175,Female,0,Yes,Yes,2,Yes,No,45.26,90.52,No
+176,Female,0,Yes,Yes,37,Yes,DSL,40.42,1495.54,Yes
+177,Male,0,Yes,No,20,Yes,No,31.41,628.2,No
+178,Male,1,Yes,No,26,Yes,Fiber optic,105.43,2741.18,No
+179,Male,0,No,Yes,29,Yes,No,76.69,2224.01,No
+180,Male,0,No,No,1,Yes,No,25.79,25.79,No
+181,Male,0,No,No,35,Yes,DSL,57.02,1995.7,No
+182,Male,0,No,Yes,70,Yes,No,55.51,3885.7,No
+183,Female,0,Yes,Yes,59,Yes,Fiber optic,36.54,2155.86,No
+184,Male,0,Yes,No,69,Yes,DSL,62.42,4306.98,No
+185,Male,0,Yes,Yes,33,Yes,DSL,51.87,1711.71,Yes
+186,Male,0,Yes,Yes,51,Yes,No,52.86,2695.86,No
+187,Female,0,No,Yes,12,Yes,DSL,93.38,1120.56,No
+188,Male,0,Yes,No,20,Yes,DSL,40.77,815.4,No
+189,Male,0,Yes,No,53,Yes,DSL,83.47,4423.91,No
+190,Female,0,No,Yes,43,Yes,DSL,76.21,3277.03,No
+191,Male,0,No,No,50,Yes,DSL,75.95,3797.5,No
+192,Male,1,No,Yes,29,Yes,DSL,85.63,2483.27,No
+193,Male,0,No,No,57,Yes,Fiber optic,73.93,4214.01,No
+194,Male,0,Yes,Yes,39,Yes,No,107.68,4199.52,No
+195,Male,0,Yes,Yes,56,Yes,Fiber optic,86.91,4866.96,No
+196,Female,1,No,No,43,No,DSL,73.79,3172.97,No
+197,Female,1,Yes,Yes,50,Yes,DSL,102.64,5132.0,No
+198,Female,0,Yes,No,23,Yes,No,79.83,1836.09,No
+199,Male,0,Yes,No,44,Yes,Fiber optic,47.7,2098.8,No
+200,Male,0,No,Yes,38,Yes,No,39.12,1486.56,No
+201,Male,0,Yes,Yes,23,Yes,Fiber optic,33.54,771.42,No
+202,Female,0,No,No,45,Yes,DSL,109.74,4938.3,No
+203,Male,0,Yes,Yes,52,Yes,No,90.43,4702.36,Yes
+204,Male,1,Yes,Yes,50,Yes,No,113.61,5680.5,No
+205,Female,0,Yes,Yes,8,Yes,DSL,79.54,636.32,No
+206,Male,0,No,Yes,1,Yes,No,66.29,66.29,Yes
+207,Female,0,Yes,Yes,8,Yes,Fiber optic,24.09,192.72,Yes
+208,Female,0,No,No,29,Yes,Fiber optic,86.51,2508.79,No
+209,Female,0,No,No,5,Yes,Fiber optic,77.39,386.95,Yes
+210,Male,0,No,Yes,47,Yes,Fiber optic,119.0,5593.0,Yes
+211,Male,0,Yes,Yes,34,Yes,DSL,42.39,1441.26,Yes
+212,Male,0,Yes,Yes,65,Yes,No,72.14,4689.1,No
+213,Male,0,Yes,No,55,No,Fiber optic,84.4,4642.0,No
+214,Male,0,Yes,Yes,43,Yes,DSL,83.75,3601.25,No
+215,Male,1,No,No,30,Yes,No,75.25,2257.5,No
+216,Male,0,No,No,17,Yes,No,97.25,1653.25,No
+217,Female,0,No,No,26,Yes,DSL,38.91,1011.66,No
+218,Male,1,Yes,Yes,8,Yes,DSL,92.01,736.08,No
+219,Female,0,No,No,47,No,Fiber optic,81.21,3816.87,No
+220,Male,1,Yes,Yes,46,Yes,No,109.4,5032.4,No
+221,Male,0,No,No,68,Yes,No,104.41,7099.88,No
+222,Male,1,Yes,Yes,33,Yes,DSL,50.14,1654.62,Yes
+223,Female,0,Yes,No,1,Yes,No,46.18,46.18,No
+224,Female,1,No,Yes,19,Yes,Fiber optic,118.13,2244.47,No
+225,Female,0,No,No,31,Yes,No,71.78,2225.18,No
+226,Female,1,No,Yes,14,Yes,DSL,110.45,1546.3,Yes
+227,Male,0,No,Yes,53,Yes,DSL,34.72,1840.16,No
+228,Female,0,Yes,Yes,48,Yes,Fiber optic,83.57,4011.36,No
+229,Male,1,No,Yes,69,Yes,Fiber optic,100.61,6942.09,No
+230,Male,0,No,No,62,Yes,No,114.63,7107.06,No
+231,Female,0,No,No,66,Yes,No,52.41,3459.06,No
+232,Female,0,Yes,Yes,64,Yes,DSL,91.95,5884.8,No
+233,Female,0,Yes,No,70,Yes,Fiber optic,72.96,5107.2,No
+234,Female,0,No,Yes,63,Yes,Fiber optic,24.18,1523.34,Yes
+235,Female,0,Yes,Yes,33,Yes,Fiber optic,88.38,2916.54,No
+236,Female,1,No,No,41,Yes,No,88.39,3623.99,No
+237,Female,0,Yes,Yes,48,Yes,Fiber optic,112.92,5420.16,No
+238,Female,0,Yes,Yes,13,Yes,DSL,68.73,893.49,No
+239,Male,1,Yes,No,31,Yes,DSL,41.49,1286.19,No
+240,Female,1,Yes,Yes,68,Yes,No,22.55,1533.4,No
+241,Female,0,No,Yes,4,Yes,No,60.4,241.6,No
+242,Male,0,No,Yes,19,Yes,Fiber optic,48.8,927.2,No
+243,Female,0,No,Yes,70,Yes,No,95.63,6694.1,No
+244,Male,0,Yes,No,13,Yes,DSL,54.14,703.82,No
+245,Male,0,No,No,23,Yes,Fiber optic,114.81,2640.63,Yes
+246,Female,0,No,No,1,Yes,DSL,116.16,116.16,No
+247,Male,0,No,Yes,54,Yes,Fiber optic,81.33,4391.82,No
+248,Male,0,Yes,Yes,71,Yes,No,112.72,8003.12,No
+249,Male,1,Yes,No,15,Yes,Fiber optic,95.61,1434.15,No
+250,Male,1,Yes,Yes,65,Yes,Fiber optic,73.78,4795.7,No
+251,Female,0,No,Yes,71,Yes,DSL,36.39,2583.69,No
+252,Male,0,No,Yes,15,Yes,DSL,64.78,971.7,No
+253,Female,0,No,Yes,21,Yes,Fiber optic,75.21,1579.41,Yes
+254,Male,0,Yes,No,19,Yes,No,106.12,2016.28,Yes
+255,Male,0,Yes,No,60,Yes,No,67.1,4026.0,No
+256,Male,0,No,No,33,Yes,DSL,109.56,3615.48,No
+257,Male,1,Yes,Yes,49,Yes,No,86.78,4252.22,No
+258,Female,0,Yes,No,35,Yes,DSL,31.97,1118.95,No
+259,Female,1,Yes,No,44,Yes,No,119.49,5257.56,No
+260,Male,0,Yes,Yes,11,Yes,Fiber optic,71.78,789.58,No
+261,Male,0,No,Yes,66,No,DSL,57.97,3826.02,Yes
+262,Female,0,Yes,No,46,No,DSL,85.23,3920.58,No
+263,Male,1,Yes,No,9,Yes,Fiber optic,29.11,261.99,No
+264,Male,1,Yes,No,3,Yes,DSL,82.93,248.79,Yes
+265,Male,0,Yes,No,26,Yes,No,68.82,1789.32,No
+266,Female,0,No,Yes,48,Yes,No,59.48,2855.04,Yes
+267,Female,0,No,No,66,Yes,DSL,115.21,7603.86,Yes
+268,Female,0,Yes,No,70,Yes,No,71.3,4991.0,No
+269,Male,1,Yes,Yes,28,Yes,DSL,40.35,1129.8,Yes
+270,Male,0,Yes,No,26,Yes,Fiber optic,64.81,1685.06,No
+271,Female,0,Yes,Yes,25,Yes,DSL,111.78,2794.5,No
+272,Female,0,Yes,Yes,12,Yes,Fiber optic,35.96,431.52,No
+273,Female,1,Yes,Yes,5,Yes,No,39.82,199.1,No
+274,Female,0,No,No,48,Yes,Fiber optic,19.33,927.84,No
+275,Male,0,Yes,No,37,Yes,No,19.45,719.65,No
+276,Female,0,No,Yes,44,Yes,DSL,102.6,4514.4,No
+277,Male,0,No,No,15,Yes,No,92.68,1390.2,Yes
+278,Female,0,Yes,No,43,Yes,DSL,54.21,2331.03,No
+279,Male,0,No,Yes,48,Yes,DSL,89.23,4283.04,Yes
+280,Female,1,No,Yes,70,Yes,Fiber optic,58.31,4081.7,No
+281,Female,0,No,No,46,Yes,Fiber optic,115.2,5299.2,Yes
+282,Female,1,No,Yes,43,No,Fiber optic,116.64,5015.52,No
+283,Female,1,No,No,21,Yes,Fiber optic,58.06,1219.26,No
+284,Male,0,No,No,23,Yes,No,105.13,2417.99,No
+285,Female,0,Yes,No,47,Yes,No,96.86,4552.42,No
+286,Male,1,No,No,15,Yes,No,49.62,744.3,No
+287,Male,0,No,Yes,25,Yes,DSL,41.67,1041.75,Yes
+288,Male,0,No,Yes,36,Yes,No,64.74,2330.64,No
+289,Male,0,Yes,Yes,51,Yes,No,97.7,4982.7,No
+290,Female,0,No,Yes,15,Yes,No,115.94,1739.1,No
+291,Male,1,Yes,No,68,Yes,Fiber optic,95.89,6520.52,No
+292,Male,0,No,No,21,Yes,No,105.23,2209.83,No
+293,Male,0,Yes,Yes,13,Yes,DSL,79.51,1033.63,No
+294,Female,0,Yes,No,19,Yes,Fiber optic,103.21,1960.99,No
+295,Female,0,No,No,34,Yes,DSL,98.01,3332.34,Yes
+296,Female,0,No,No,68,Yes,No,56.45,3838.6,Yes
+297,Female,0,Yes,Yes,52,Yes,Fiber optic,74.3,3863.6,Yes
+298,Male,0,No,Yes,27,Yes,DSL,100.08,2702.16,No
+299,Male,0,Yes,Yes,29,Yes,No,22.7,658.3,No
+300,Female,0,Yes,No,28,Yes,DSL,100.42,2811.76,No
+301,Male,0,Yes,Yes,35,Yes,DSL,36.14,1264.9,No
+302,Male,1,Yes,Yes,8,Yes,DSL,70.5,564.0,No
+303,Male,0,Yes,Yes,16,No,No,100.44,1607.04,No
+304,Female,0,No,Yes,36,Yes,No,43.89,1580.04,No
+305,Female,1,Yes,Yes,30,Yes,DSL,43.07,1292.1,Yes
+306,Male,0,Yes,Yes,18,Yes,Fiber optic,59.08,1063.44,Yes
+307,Female,0,No,No,2,Yes,Fiber optic,109.25,218.5,No
+308,Female,0,Yes,No,49,Yes,No,18.05,884.45,No
+309,Female,0,No,Yes,4,No,No,109.94,439.76,No
+310,Female,0,No,Yes,7,Yes,No,33.69,235.83,No
+311,Female,0,No,No,39,Yes,No,118.99,4640.61,No
+312,Male,0,Yes,No,13,Yes,No,115.39,1500.07,Yes
+313,Female,0,Yes,Yes,31,Yes,Fiber optic,68.46,2122.26,Yes
+314,Male,0,Yes,Yes,71,Yes,No,70.3,4991.3,No
+315,Male,0,No,Yes,63,Yes,DSL,67.12,4228.56,No
+316,Female,0,Yes,Yes,56,Yes,DSL,82.82,4637.92,No
+317,Male,0,No,No,42,Yes,Fiber optic,27.25,1144.5,No
+318,Male,0,Yes,Yes,61,Yes,DSL,21.33,1301.13,No
+319,Male,1,No,Yes,42,No,Fiber optic,23.89,1003.38,No
+320,Female,0,Yes,Yes,56,Yes,Fiber optic,63.33,3546.48,No
+321,Female,0,Yes,Yes,36,Yes,DSL,46.11,1659.96,No
+322,Male,0,Yes,No,68,Yes,No,81.45,5538.6,No
+323,Female,0,No,No,7,Yes,DSL,119.23,834.61,No
+324,Female,0,No,No,54,Yes,DSL,57.4,3099.6,No
+325,Female,1,Yes,Yes,1,Yes,Fiber optic,76.53,76.53,Yes
+326,Female,1,Yes,Yes,44,Yes,DSL,60.39,2657.16,No
+327,Male,0,No,No,45,No,Fiber optic,104.42,4698.9,No
+328,Male,1,No,Yes,47,Yes,No,110.03,5171.41,No
+329,Female,0,No,Yes,13,No,No,107.49,1397.37,No
+330,Female,0,Yes,No,22,Yes,No,117.39,2582.58,No
+331,Male,0,No,No,21,Yes,DSL,20.81,437.01,No
+332,Male,1,Yes,No,9,Yes,Fiber optic,103.66,932.94,No
+333,Female,0,No,No,26,Yes,No,94.68,2461.68,Yes
+334,Male,0,Yes,Yes,9,No,Fiber optic,41.33,371.97,No
+335,Female,0,No,Yes,15,Yes,Fiber optic,115.54,1733.1,No
+336,Female,0,No,No,10,Yes,No,33.11,331.1,No
+337,Male,0,No,Yes,42,Yes,No,87.31,3667.02,No
+338,Male,0,No,No,24,Yes,Fiber optic,40.94,982.56,No
+339,Female,0,No,No,49,Yes,No,62.0,3038.0,No
+340,Female,0,Yes,Yes,26,No,Fiber optic,91.35,2375.1,No
+341,Male,0,No,No,37,Yes,Fiber optic,75.46,2792.02,No
+342,Female,0,No,Yes,68,Yes,No,61.61,4189.48,Yes
+343,Male,0,No,Yes,50,Yes,DSL,51.29,2564.5,No
+344,Female,0,Yes,Yes,24,Yes,No,103.65,2487.6,No
+345,Male,1,No,Yes,19,Yes,DSL,32.67,620.73,No
+346,Male,0,Yes,No,60,Yes,Fiber optic,61.87,3712.2,No
+347,Male,0,No,Yes,39,Yes,Fiber optic,110.18,4297.02,No
+348,Female,0,No,No,18,Yes,DSL,104.28,1877.04,No
+349,Female,0,Yes,No,19,Yes,Fiber optic,58.9,1119.1,Yes
+350,Male,0,No,No,36,Yes,DSL,95.84,3450.24,No
+351,Female,0,Yes,No,55,Yes,DSL,101.96,5607.8,No
+352,Male,0,Yes,Yes,69,Yes,Fiber optic,108.67,7498.23,No
+353,Male,0,No,Yes,47,Yes,DSL,73.54,3456.38,No
+354,Female,0,Yes,No,49,Yes,No,38.86,1904.14,No
+355,Female,0,No,No,33,Yes,No,44.04,1453.32,No
+356,Male,0,No,Yes,21,Yes,Fiber optic,48.16,1011.36,No
+357,Female,0,Yes,No,22,Yes,Fiber optic,78.57,1728.54,Yes
+358,Female,0,Yes,Yes,48,Yes,DSL,21.35,1024.8,Yes
+359,Male,0,Yes,No,37,Yes,DSL,82.88,3066.56,No
+360,Male,0,Yes,Yes,15,No,DSL,55.16,827.4,Yes
+361,Female,0,No,No,35,Yes,DSL,48.11,1683.85,No
+362,Male,0,No,No,71,Yes,No,107.71,7647.41,No
+363,Male,0,Yes,Yes,32,Yes,No,64.92,2077.44,No
+364,Female,0,No,No,11,Yes,Fiber optic,27.7,304.7,No
+365,Male,1,No,No,10,Yes,DSL,102.33,1023.3,No
+366,Male,1,No,Yes,57,Yes,DSL,22.86,1303.02,No
+367,Female,0,No,No,25,Yes,Fiber optic,92.13,2303.25,No
+368,Female,0,Yes,Yes,2,Yes,DSL,96.94,193.88,Yes
+369,Male,0,Yes,Yes,64,Yes,DSL,53.97,3454.08,No
+370,Male,0,No,No,35,Yes,DSL,102.13,3574.55,No
+371,Female,0,Yes,No,7,Yes,DSL,70.6,494.2,No
+372,Female,0,Yes,No,18,Yes,DSL,65.26,1174.68,No
+373,Female,0,Yes,No,67,Yes,Fiber optic,22.63,1516.21,Yes
+374,Female,0,No,No,42,Yes,DSL,47.58,1998.36,No
+375,Male,0,No,No,39,Yes,Fiber optic,112.96,4405.44,No
+376,Female,0,No,No,41,Yes,DSL,57.97,2376.77,No
+377,Female,0,Yes,Yes,24,Yes,No,73.76,1770.24,No
+378,Male,0,No,No,60,Yes,No,72.27,4336.2,No
+379,Female,0,No,Yes,46,Yes,No,78.22,3598.12,No
+380,Male,0,Yes,No,19,Yes,No,24.26,460.94,No
+381,Female,0,No,No,68,Yes,Fiber optic,54.94,3735.92,No
+382,Female,1,No,Yes,42,Yes,Fiber optic,91.76,3853.92,No
+383,Female,0,Yes,No,32,Yes,DSL,38.46,1230.72,Yes
+384,Male,0,Yes,No,39,Yes,No,38.76,1511.64,No
+385,Male,0,Yes,Yes,36,No,Fiber optic,19.03,685.08,No
+386,Female,0,No,No,36,Yes,DSL,62.62,2254.32,No
+387,Male,0,No,No,3,Yes,DSL,108.04,324.12,No
+388,Male,0,No,No,8,Yes,Fiber optic,23.29,186.32,No
+389,Male,0,Yes,Yes,70,Yes,No,37.49,2624.3,No
+390,Male,0,Yes,No,41,No,DSL,49.63,2034.83,No
+391,Male,0,No,No,68,Yes,No,92.64,6299.52,No
+392,Male,0,No,No,13,Yes,No,83.34,1083.42,Yes
+393,Female,0,Yes,No,49,Yes,No,60.43,2961.07,Yes
+394,Female,0,Yes,Yes,60,Yes,DSL,95.43,5725.8,No
+395,Male,0,Yes,Yes,2,Yes,No,80.18,160.36,Yes
+396,Female,1,Yes,No,60,Yes,DSL,109.4,6564.0,Yes
+397,Female,0,No,No,5,Yes,No,101.44,507.2,No
+398,Female,0,Yes,Yes,44,No,DSL,43.79,1926.76,No
+399,Female,0,No,Yes,27,Yes,No,45.69,1233.63,No
+400,Male,0,No,No,32,Yes,Fiber optic,30.79,985.28,Yes
+401,Female,0,No,Yes,21,Yes,No,52.37,1099.77,No
+402,Female,0,Yes,No,8,Yes,No,119.95,959.6,Yes
+403,Male,0,Yes,Yes,50,Yes,DSL,59.39,2969.5,No
+404,Male,0,Yes,Yes,67,Yes,DSL,40.49,2712.83,No
+405,Female,0,Yes,Yes,44,Yes,No,95.77,4213.88,No
+406,Female,0,No,Yes,58,Yes,Fiber optic,73.33,4253.14,No
+407,Female,0,Yes,No,3,No,Fiber optic,33.26,99.78,Yes
+408,Female,0,Yes,Yes,70,Yes,DSL,56.83,3978.1,No
+409,Female,0,No,Yes,2,Yes,Fiber optic,60.28,120.56,No
+410,Female,0,Yes,No,44,Yes,No,94.89,4175.16,No
+411,Male,0,No,Yes,2,Yes,DSL,20.11,40.22,Yes
+412,Female,1,No,Yes,35,Yes,No,45.44,1590.4,No
+413,Female,0,No,No,30,Yes,DSL,70.79,2123.7,No
+414,Male,0,No,Yes,8,No,DSL,45.42,363.36,No
+415,Male,0,No,No,22,Yes,DSL,82.1,1806.2,No
+416,Male,0,No,No,44,No,DSL,67.15,2954.6,No
+417,Male,0,No,No,58,Yes,Fiber optic,54.89,3183.62,No
+418,Female,0,No,No,36,Yes,No,114.82,4133.52,No
+419,Female,0,Yes,Yes,69,Yes,No,82.48,5691.12,No
+420,Female,0,Yes,No,31,Yes,No,31.25,968.75,No
+421,Female,0,Yes,Yes,47,Yes,DSL,75.13,3531.11,No
+422,Female,1,Yes,Yes,55,Yes,Fiber optic,97.63,5369.65,No
+423,Female,0,No,Yes,62,Yes,No,90.27,5596.74,No
+424,Male,0,Yes,Yes,30,Yes,Fiber optic,35.55,1066.5,No
+425,Female,0,No,Yes,55,Yes,DSL,117.19,6445.45,No
+426,Male,1,Yes,Yes,16,Yes,No,63.78,1020.48,No
+427,Male,0,Yes,Yes,12,Yes,Fiber optic,34.22,410.64,No
+428,Female,0,Yes,Yes,17,Yes,DSL,36.38,618.46,No
+429,Male,1,No,Yes,16,No,Fiber optic,28.02,448.32,No
+430,Female,1,Yes,Yes,12,Yes,No,99.96,1199.52,Yes
+431,Male,0,No,No,8,No,No,30.45,243.6,No
+432,Female,0,No,No,3,Yes,DSL,30.76,92.28,No
+433,Male,0,Yes,No,16,Yes,DSL,104.75,1676.0,Yes
+434,Female,0,Yes,Yes,30,Yes,DSL,53.15,1594.5,No
+435,Female,1,Yes,No,23,Yes,Fiber optic,21.15,486.45,No
+436,Female,0,No,No,5,Yes,Fiber optic,23.29,116.45,Yes
+437,Female,0,Yes,No,65,Yes,Fiber optic,32.5,2112.5,No
+438,Female,0,No,Yes,30,Yes,DSL,39.77,1193.1,No
+439,Male,0,No,Yes,21,Yes,No,85.84,1802.64,No
+440,Male,0,Yes,Yes,70,Yes,No,34.05,2383.5,No
+441,Male,0,Yes,Yes,22,Yes,Fiber optic,30.13,662.86,Yes
+442,Female,0,No,No,32,Yes,Fiber optic,96.0,3072.0,Yes
+443,Male,0,No,No,33,Yes,No,86.45,2852.85,No
+444,Female,0,No,No,16,Yes,No,62.4,998.4,No
+445,Female,0,Yes,No,38,Yes,Fiber optic,74.03,2813.14,No
+446,Male,0,No,Yes,14,Yes,Fiber optic,49.82,697.48,Yes
+447,Male,0,Yes,Yes,36,Yes,No,67.22,2419.92,No
+448,Female,0,No,Yes,23,Yes,DSL,69.68,1602.64,Yes
+449,Male,0,No,No,66,Yes,Fiber optic,57.5,3795.0,Yes
+450,Female,0,Yes,Yes,2,Yes,No,110.47,220.94,No
+451,Female,0,No,Yes,65,Yes,No,19.64,1276.6,No
+452,Female,0,Yes,No,67,Yes,No,97.78,6551.26,No
+453,Female,0,Yes,No,52,Yes,No,30.69,1595.88,No
+454,Female,0,No,Yes,62,Yes,DSL,99.35,6159.7,No
+455,Male,0,Yes,Yes,23,Yes,No,80.82,1858.86,No
+456,Male,1,Yes,Yes,26,Yes,Fiber optic,104.01,2704.26,No
+457,Female,0,No,Yes,68,Yes,DSL,27.95,1900.6,No
+458,Female,0,Yes,Yes,55,Yes,No,75.02,4126.1,No
+459,Male,0,Yes,Yes,6,Yes,DSL,69.11,414.66,No
+460,Male,0,Yes,No,35,Yes,Fiber optic,90.03,3151.05,Yes
+461,Female,0,No,No,22,Yes,No,72.5,1595.0,No
+462,Male,0,Yes,No,43,Yes,Fiber optic,73.15,3145.45,Yes
+463,Female,0,No,Yes,15,Yes,No,61.82,927.3,No
+464,Male,0,No,No,60,Yes,No,49.5,2970.0,No
+465,Female,0,Yes,Yes,12,Yes,No,67.19,806.28,Yes
+466,Male,1,Yes,Yes,49,Yes,No,30.09,1474.41,Yes
+467,Female,0,Yes,No,42,Yes,No,116.07,4874.94,No
+468,Male,1,No,Yes,38,Yes,DSL,90.87,3453.06,No
+469,Male,0,Yes,Yes,45,Yes,No,115.15,5181.75,Yes
+470,Female,0,Yes,No,35,Yes,No,41.13,1439.55,No
+471,Male,1,Yes,No,30,Yes,DSL,107.69,3230.7,No
+472,Female,0,Yes,No,30,No,DSL,100.5,3015.0,No
+473,Male,0,Yes,Yes,6,Yes,DSL,87.07,522.42,No
+474,Female,0,No,No,67,Yes,DSL,81.75,5477.25,No
+475,Male,0,No,No,7,Yes,DSL,50.29,352.03,No
+476,Female,0,Yes,Yes,52,Yes,DSL,101.27,5266.04,No
+477,Male,0,Yes,No,14,Yes,No,69.15,968.1,No
+478,Female,0,Yes,No,15,Yes,No,25.23,378.45,Yes
+479,Male,0,Yes,No,21,Yes,Fiber optic,49.91,1048.11,Yes
+480,Female,0,No,Yes,35,Yes,No,113.4,3969.0,Yes
+481,Female,0,Yes,Yes,66,Yes,No,104.77,6914.82,No
+482,Female,0,No,Yes,2,Yes,DSL,118.15,236.3,No
+483,Male,0,No,Yes,35,Yes,DSL,82.06,2872.1,No
+484,Female,0,Yes,No,20,Yes,No,43.25,865.0,No
+485,Male,0,No,Yes,10,Yes,Fiber optic,34.61,346.1,No
+486,Female,1,No,Yes,25,Yes,DSL,37.07,926.75,Yes
+487,Male,0,No,No,66,Yes,No,20.02,1321.32,No
+488,Female,0,No,No,25,Yes,No,57.85,1446.25,No
+489,Male,0,Yes,No,54,Yes,Fiber optic,37.53,2026.62,No
+490,Male,0,Yes,Yes,33,Yes,Fiber optic,59.99,1979.67,No
+491,Female,0,No,Yes,36,Yes,DSL,113.37,4081.32,No
+492,Male,0,Yes,Yes,14,No,Fiber optic,61.92,866.88,No
+493,Male,0,Yes,No,65,Yes,No,107.55,6990.75,No
+494,Female,0,Yes,No,54,Yes,No,79.76,4307.04,No
+495,Male,0,Yes,Yes,52,Yes,Fiber optic,43.21,2246.92,No
+496,Male,1,Yes,No,3,Yes,Fiber optic,54.3,162.9,Yes
+497,Male,0,No,No,41,Yes,Fiber optic,26.56,1088.96,No
+498,Female,0,Yes,No,6,No,Fiber optic,52.01,312.06,Yes
+499,Male,1,Yes,Yes,25,Yes,DSL,87.11,2177.75,No
+500,Female,0,Yes,No,13,Yes,Fiber optic,25.36,329.68,Yes
