@@ -32,5 +32,16 @@ Business recommendations and actionable insights derived from the analysis.
 - dashboard_page.png
 - insights_page.png
 
+  ## Dashboard Screenshots
+
+### Home Page
+![Home Page](home_page.png)
+
+### Dashboard
+![Dashboard](dashboard_page.png)
+
+### Insights
+![Insights](insights_page.png)
+
 ## Business Objective
 Identify customers at high risk of churn and provide data-driven recommendations to improve customer retention.
